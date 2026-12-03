@@ -1,0 +1,10 @@
+[Pp]asswords.txt
+
+folder/
+
+*.log
+*a*
+
+*.swp
+
+# Это комментарий!
